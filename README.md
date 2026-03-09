@@ -5,12 +5,12 @@ I'm Anthony, a frontend web developer based in Jamaica.
 
 🛠️ My core tech stack includes JavaScript, CSS, and HTML.
 
-📚 Currently expanding my skills with TypeScript, React.js, and Next.js.
+📚 Currently expanding my skills with react.js, TypeScript, and Next.js.
 
 🎯 My goal is to build a solid intermediate understanding of Full-Stack Development.
 
 
-This profile documents my journey—project by project—towards becoming a well-rounded developer. 🚀
+This profile documents my project-based journey becoming a well-rounded developer. 🚀
 
 <!--
 **CoderThony/coderthony** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
