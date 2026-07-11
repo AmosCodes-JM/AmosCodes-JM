@@ -1,11 +1,11 @@
 <p align="center">
   <a href="https://github.com/AmosCodes-JM">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=922&text=Hi%20there%20%F0%9F%91%8B%20I'm%20AmosCodes%2C" alt="Hi there 👋 I&#39;m AmosCodes" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=890&text=Hi%20there%20%F0%9F%91%8B%20I'm%20AmosCodes" alt="Hi there 👋 I&#39;m AmosCodes" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=3fb950&center=true&vCenter=true&width=900&height=44&lines=A%20frontend%20web%20developer%20based%20in%20Jamaica%F0%9F%96%A4%F0%9F%92%9A%F0%9F%92%9B;%F0%9F%92%A1%20I%20love%20turning%20ideas%20into%20websites%20and%20use%20projects%20as%20my%20main%20way%20of%20learning%20and%20growing." alt="Typing headlines" />
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=e3b341&center=true&vCenter=true&width=900&height=44&lines=A%20frontend%20web%20developer%20based%20in%20Jamaica%F0%9F%96%A4%F0%9F%92%9A%F0%9F%92%9B;%F0%9F%92%A1%20I%20love%20turning%20ideas%20into%20websites%20and%20use%20projects%20as%20my%20main%20way%20of%20learning%20and%20growing." alt="Typing headlines" />
 </p>
 
 ### 🚀 About Me
