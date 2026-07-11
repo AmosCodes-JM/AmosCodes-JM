@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/AmosCodes-JM">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=922&text=Hi%20there%20%F0%9F%91%8B%20I'm%20AmosCodes%2C" alt="Hi there 👋 I&#39;m AmosCodes," />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=922&text=Hi%20there%20%F0%9F%91%8B%20I'm%20AmosCodes%2C" alt="Hi there 👋 I&#39;m AmosCodes" />
   </a>
 </p>
 
